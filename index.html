@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; background: #f4f6f9; }
+        .stock-card {
+            width: 300px;
+            padding: 20px;
+            background: #ffffff;
+            border: 2px solid #cbd5e1;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease; /* Transition fluide pour le CSS */
+        }
+        .stock-card h3 {
+            margin: 0 0 10px 0;
+            color: #1e3a8a;
+        }
+        .price {
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .stock-card.highlight {
+            background-color: #eff6ff;
+            border-color: #3b82f6;
+            box-shadow: 0 4px 12px rgba(59, 130, 246, 0.15);
+        }
+
+        .stock-card.alert-mode {
+            background-color: #fef2f2;
+            border-color: #ef4444;
+        }
+
+        .stock-card.alert-mode h3 {
+            color: #991b1b;
+        }
+    </style>
+</head>
+<body>
+    <h2>MooVision Plateform</h2>
+    <p>welcome to moovision plateform - please login to login to get access to moovision </p>
+    <form>
+
+          <div class="field-group">
+            <label for="username">username :</label>
+            <input type="text" id="username">
+          </div>
+          <div class="password">
+            <label for="password">password :</label>
+            <input type="text" id="password">
+          </div>
+          
+          <button type="button" id="sbmtbtn">Login</button>
+    </form>
+    <ul id="verify"></ul>
+    <script src="script.js"></script>
+
+</body>
+</html>
